@@ -1,0 +1,41 @@
+The Project Gutenberg eBook of The Verdict, by Kate Chopin
+
+This eBook is for the use of anyone anywhere in the United States and most other parts of the world at no cost and with almost no restrictions whatsoever. You may copy it, give it away or re-use it under the terms of the Project Gutenberg License included with this eBook or online at www.gutenberg.org. If you are not located in the United States, you will have to check the laws of the country where you are located before using this eBook.
+
+Title: The Verdict
+Author: Kate Chopin
+Release Date: Sample text for educational purposes
+Language: English
+
+*** START OF THE PROJECT GUTENBERG EBOOK ***
+
+This is a sample text file for testing and educational purposes in the
+"Creating an LLM from Scratch" tutorial. It contains excerpts from public
+domain literature to provide training data for the language model.
+
+The text includes passages from:
+- Kate Chopin's "The Verdict"
+- William Shakespeare's "Hamlet"
+- Charles Dickens' "A Tale of Two Cities"
+
+These texts are used to demonstrate:
+1. Tokenization of natural language text
+2. Building vocabulary from diverse writing styles
+3. Training a language model on literary text
+4. Generating text in similar styles
+
+The quick brown fox jumps over the lazy dog. This pangram contains every
+letter of the English alphabet and is commonly used for testing fonts,
+keyboards, and language models.
+
+Machine learning is a subset of artificial intelligence that enables
+computers to learn from data without being explicitly programmed. Deep
+learning, a subset of machine learning, uses neural networks with many
+layers to model complex patterns in data.
+
+Natural language processing combines linguistics, computer science, and
+artificial intelligence to enable computers to understand, interpret,
+and generate human language. Large language models represent a significant
+advance in this field.
+
+*** END OF SAMPLE TEXT ***

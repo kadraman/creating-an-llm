@@ -1,0 +1,144 @@
+The Verdict
+
+by Kate Chopin
+
+She went on as if nothing had happened, and presently she began to talk about other things. It was not long before she had said all that she cared to say, and she was silent. The two women sat looking out of the window at the fast-fading landscape, and the stillness that had fallen between them was not uncomfortable. Far away the sea was murmuring, and the wind was sighing among the trees. It was a pleasant sound, and it soothed her.
+
+"I suppose you think it was very wrong of me," she said at last, "to come away like this?"
+
+"I am sure I do not know what you mean," answered her companion, gently.
+
+"I mean that I have run away from my husband. I have left him and my children, and I have come here alone."
+
+"Why, that was foolish of you!" exclaimed the other, with a little laugh. "Why did you do it?"
+
+"I could not help it," she said, slowly. "I love another man."
+
+"Ah!" said her friend, softly. "That is a different matter. But why did you tell me?"
+
+"Because you are my friend, and I wanted you to know."
+
+"And what do you intend to do?"
+
+"I do not know. I have not thought. I only know that I cannot go back."
+
+The sun had sunk below the horizon, and the sky was filled with the soft gray of the coming night. A cool wind had sprung up, and it brought with it the sound of the sea.
+
+"You must come back with me," said her friend, decisively. "You must go back to your husband and your children."
+
+"I cannot," she answered, firmly. "I have tried to love him, but I cannot. It would be useless for me to go back."
+
+"But you must think of your children!"
+
+"I do think of them. That is why I am miserable. But I cannot help it. I love another man, and I cannot go back to the life I have left."
+
+Her friend was silent for a long time. Then she said, gently:
+
+"You are unhappy. I can see that. But perhaps it would be better if you were to go back. Perhaps, in time, you might learn to love your husband again."
+
+"No," she answered, shaking her head. "It is too late for that. I know myself. I know that I should only be miserable if I went back."
+
+"But your children need you."
+
+"Yes, I know. Oh, I know it! But I cannot help it. I love another man, and I must follow my heart."
+
+She stood up and walked to the window. She looked out at the darkening landscape, and the tears came into her eyes. Her friend came and stood beside her, and put her arm around her.
+
+"Don't cry," she said, softly. "It will all come right in the end."
+
+"Do you think so?" she asked, wistfully.
+
+"Yes, I am sure of it. You are young, and you have your whole life before you. Something will happen, and you will find happiness yet."
+
+She turned and looked at her friend, and she smiled faintly.
+
+"You are very good to me," she said. "I don't know what I should do without you."
+
+"Don't talk like that," said her friend, cheerfully. "I shall always be your friend, whatever happens. And now come away from this window. It is getting cold, and you will catch your death."
+
+They went back into the house, and she made a fire, and they sat and talked until it was late. And when at last she went away, she felt happier than she had felt for a long time.
+
+For she knew that her friend did not judge her, and that she would always be her friend, whatever she might do.
+To be, or not to be, that is the question:
+Whether 'tis nobler in the mind to suffer
+The slings and arrows of outrageous fortune,
+Or to take arms against a sea of troubles
+And by opposing end them. To die—to sleep,
+No more; and by a sleep to say we end
+The heart-ache and the thousand natural shocks
+That flesh is heir to: 'tis a consummation
+Devoutly to be wish'd. To die, to sleep;
+To sleep, perchance to dream—ay, there's the rub:
+For in that sleep of death what dreams may come,
+When we have shuffled off this mortal coil,
+Must give us pause—there's the respect
+That makes calamity of so long life.
+For who would bear the whips and scorns of time,
+Th'oppressor's wrong, the proud man's contumely,
+The pangs of despis'd love, the law's delay,
+The insolence of office, and the spurns
+That patient merit of th'unworthy takes,
+When he himself might his quietus make
+With a bare bodkin? Who would fardels bear,
+To grunt and sweat under a weary life,
+But that the dread of something after death,
+The undiscover'd country, from whose bourn
+No traveller returns, puzzles the will,
+And makes us rather bear those ills we have
+Than fly to others that we know not of?
+Thus conscience does make cowards of us all,
+And thus the native hue of resolution
+Is sicklied o'er with the pale cast of thought,
+And enterprises of great pitch and moment
+With this regard their currents turn awry
+And lose the name of action.
+
+-- William Shakespeare, Hamlet
+It was the best of times, it was the worst of times, it was the age of wisdom, it was the age of foolishness, it was the epoch of belief, it was the epoch of incredulity, it was the season of Light, it was the season of Darkness, it was the spring of hope, it was the winter of despair, we had everything before us, we had nothing before us, we were all going direct to Heaven, we were all going direct the other way—in short, the period was so far like the present period, that some of its noisiest authorities insisted on its being received, for good or for evil, in the superlative degree of comparison only.
+
+There were a king with a large jaw and a queen with a plain face, on the throne of England; there were a king with a large jaw and a queen with a fair face, on the throne of France. In both countries it was clearer than crystal to the lords of the State preserves of loaves and fishes, that things in general were settled for ever.
+
+It was the year of Our Lord one thousand seven hundred and seventy-five. Spiritual revelations were conceded to England at that favoured period, as at this. Mrs. Southcott had recently attained her five-and-twentieth blessed birthday, of whom a prophetic private in the Life Guards had heralded the sublime appearance by announcing that arrangements were made for the swallowing up of London and Westminster. Even the Cock-lane ghost had been laid only a round dozen of years, after rapping out its messages, as the spirits of this very year last past (supernaturally deficient in originality) rapped out theirs. Mere messages in the earthly order of events had lately come to the English Crown and People, from a congress of British subjects in America: which, strange to relate, have proved more important to the human race than any communications yet received through any of the chickens of the Cock-lane brood.
+
+-- Charles Dickens, A Tale of Two Cities
+The Project Gutenberg eBook of The Verdict, by Kate Chopin
+
+This eBook is for the use of anyone anywhere in the United States and most other parts of the world at no cost and with almost no restrictions whatsoever. You may copy it, give it away or re-use it under the terms of the Project Gutenberg License included with this eBook or online at www.gutenberg.org. If you are not located in the United States, you will have to check the laws of the country where you are located before using this eBook.
+
+Title: The Verdict
+Author: Kate Chopin
+Release Date: Sample text for educational purposes
+Language: English
+
+*** START OF THE PROJECT GUTENBERG EBOOK ***
+
+This is a sample text file for testing and educational purposes in the
+"Creating an LLM from Scratch" tutorial. It contains excerpts from public
+domain literature to provide training data for the language model.
+
+The text includes passages from:
+- Kate Chopin's "The Verdict"
+- William Shakespeare's "Hamlet"
+- Charles Dickens' "A Tale of Two Cities"
+
+These texts are used to demonstrate:
+1. Tokenization of natural language text
+2. Building vocabulary from diverse writing styles
+3. Training a language model on literary text
+4. Generating text in similar styles
+
+The quick brown fox jumps over the lazy dog. This pangram contains every
+letter of the English alphabet and is commonly used for testing fonts,
+keyboards, and language models.
+
+Machine learning is a subset of artificial intelligence that enables
+computers to learn from data without being explicitly programmed. Deep
+learning, a subset of machine learning, uses neural networks with many
+layers to model complex patterns in data.
+
+Natural language processing combines linguistics, computer science, and
+artificial intelligence to enable computers to understand, interpret,
+and generate human language. Large language models represent a significant
+advance in this field.
+
+*** END OF SAMPLE TEXT ***
